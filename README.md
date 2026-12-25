@@ -152,7 +152,7 @@ You should see output similar to this, confirming that the script was executed b
 ```
 Hello from FreeCAD's Python! You are using the FreeCAD Python interpreter:
 Python executable: /path/to/your/bazel/cache/.../squashfs-root/usr/bin/freecadcmd
-Python version: 3.11.13 | packaged by conda-forge | (main, Jun 4 2025, 15:08:00) [GCC 13.3.0]
+Python version: 3.13.18 | packaged by conda-forge | (main, Jun 4 2025, 15:08:00) [GCC 13.3.0]
 ```
 
 ## Project Vision

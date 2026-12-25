@@ -70,7 +70,7 @@ The evolution towards Bzlmod and the platforms framework is a deliberate move aw
 
 ## Section 2: The Toolchain Resolution Framework: Bazel's Dependency Injection System
 
-At the heart of Bazel's modern build configuration is the toolchain resolution framework. This system is what connects a rule's abstract need for a tool (like "a Python interpreter") to a concrete implementation (like "the custom Python 3.11.5 interpreter for Linux x86_64"). The framework is best understood as a form of compile-time dependency injection, where abstract interfaces are declared and concrete implementations are selected and "injected" based on platform constraints.17
+At the heart of Bazel's modern build configuration is the toolchain resolution framework. This system is what connects a rule's abstract need for a tool (like "a Python interpreter") to a concrete implementation (like "the custom Python 3.13.18 interpreter for Linux x86_64"). The framework is best understood as a form of compile-time dependency injection, where abstract interfaces are declared and concrete implementations are selected and "injected" based on platform constraints.17
 
 2.1 The Core Components of a Toolchain
 

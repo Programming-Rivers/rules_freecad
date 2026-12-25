@@ -28,9 +28,9 @@ python = use_extension(
 )
 python.toolchain(
     is_default = False,
-    python_version = "3.11",
+    python_version = "3.13",
 )
-use_repo(python, "python_3_11", "python_versions", "pythons_hub")
+use_repo(python, "python_3_13", "python_versions", "pythons_hub")
 
 pip = use_extension(
     "@rules_python//python/extensions:pip.bzl",
@@ -38,7 +38,7 @@ pip = use_extension(
 )
 pip.parse(
     hub_name = "rules_freecad_pypi",
-    python_version = "3.11",
+    python_version = "3.13",
     requirements_lock = "//:requirements.txt",  # Or requirements.txt if you want Bazel to generate the lock file
 )
 use_repo(pip, "rules_freecad_pypi")
